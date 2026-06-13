@@ -1,0 +1,6 @@
+{
+  "name": "Countdown Collector",
+  "description": "A thrilling cinematic temporal survival arcade game where time is your only currency and lifespan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
